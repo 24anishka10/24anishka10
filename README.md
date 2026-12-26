@@ -1,7 +1,7 @@
 # Anishka Narang
-### First-Year Computer Science Student
+### Second-Year Computer Science Student
 ## About Me :
-I am a dedicated First-Year Student at VIT Bhopal University, currently pursuing a degree in CSE ( AI & ML ). As a Student Digital Ambassador, I am passionate about leveraging technology to solve complex problems and enhancing digital literacy within my community. My academic focus lies at the intersection of software development and cybersecurity, and I am committed to building a strong foundation in modern programming languages while staying curious about emerging tech trends.
+I am a dedicated Second-Year Student at VIT Bhopal University, currently pursuing a degree in CSE ( AI & ML ). As a Student Digital Ambassador, I am passionate about leveraging technology to solve complex problems and enhancing digital literacy within my community. My academic focus lies at the intersection of software development and cybersecurity, and I am committed to building a strong foundation in modern programming languages while staying curious about emerging tech trends.
 ## Skills :
 **Technical:** Python (Basics), HTML/CSS, Git & GitHub Version Control.
 
